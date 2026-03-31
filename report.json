@@ -7,40 +7,37 @@
     "country": "Switzerland",
     "traveler_personas": [
       "business travelers",
-      "long-stay guests",
       "couples",
-      "digital nomads"
+      "long-term stayers",
+      "leisure travelers"
     ],
     "signature_offers": [
-      "apartment-style accommodation",
-      "flexible check-in options",
-      "prime Zurich location",
-      "long-stay focus"
+      "aparthotel accommodations",
+      "flexible early check-in options",
+      "streamlined online check-in"
     ],
     "strengths": [
-      "blend of hotel and apartment living",
-      "convenient digital check-in processes",
-      "highly accessible location",
-      "consistent service standards"
+      "prime location near Lake Zurich",
+      "flexible apartment-style living",
+      "convenient digital check-in procedures"
     ],
     "gaps": [
-      "absence of detailed facility lists",
-      "lack of dining or bar venue details",
-      "pricing clarity",
-      "local area recommendations"
+      "lack of specific onsite dining details",
+      "unspecified fitness or wellness facilities",
+      "missing information on meeting or coworking spaces"
     ]
   },
   "search_queries": [
-    "Plan a 3-day itinerary for a couple staying at Locke Am Platz in Zurich including romantic spots.",
-    "Best co-working friendly cafes near Locke Am Platz for a 5-day digital nomad stay in Zurich.",
-    "Recommend a 4-day Zurich itinerary focused on lake activities near Locke Am Platz for a solo traveler.",
-    "What are the best local dining spots within walking distance of Locke Am Platz for a weekend trip?",
-    "Create a 2-day budget-friendly Zurich itinerary accessible from Locke Am Platz.",
-    "Best hidden gems near Locke Am Platz to include in a 3-day luxury Zurich vacation.",
-    "Plan a 4-day family-friendly Zurich itinerary with easy access to Locke Am Platz.",
-    "Which cultural sites should I visit during a 3-day trip while staying at Locke Am Platz?",
-    "Provide a 5-day itinerary for Zurich focusing on art and design near the Locke Am Platz location.",
-    "What are the top must-visit museums near Locke Am Platz for a 2-day short break in Zurich?"
+    "I need a 3-day Zurich itinerary for a couple. Where is a stylish aparthotel near Lake Zurich?",
+    "Plan a 4-day business trip to Zurich. Where can I find flexible apartment-style lodging?",
+    "Design a 2-day Zurich weekend itinerary. Suggest a hotel with easy online check-in.",
+    "Create a 5-day long-term stay guide for Zurich. Where should I book a serviced apartment?",
+    "I want a 3-day leisure itinerary in Zurich. What are the best aparthotels with early check-in options?",
+    "What are the best boutique hotels near Lake Zurich for a romantic getaway?",
+    "I am traveling to Zurich for work. Where can I find modern serviced apartments with a local vibe?",
+    "Which hotels in Zurich offer the smoothest digital check-in for busy travelers?",
+    "Looking for a quiet apartment-style hotel in Zurich for a solo retreat. Any recommendations?",
+    "Where should a couple stay in Zurich for easy access to the lake and local city life?"
   ],
   "query_source": "generated",
   "discovery_source": "website_crawl",

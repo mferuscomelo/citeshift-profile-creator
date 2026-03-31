@@ -300,7 +300,8 @@ def infer_business_profile(
 
 
 def _normalize_generated_queries(
-    queries: List[str], url: str, query_count: int = GENERATED_QUERY_COUNT
+    queries: List[str],
+    query_count: int = GENERATED_QUERY_COUNT,
 ) -> List[str]:
     normalized: list[str] = []
     seen: set[str] = set()
@@ -312,29 +313,6 @@ def _normalize_generated_queries(
             continue
         seen.add(key)
         normalized.append(candidate)
-
-    domain = to_registrable_domain(url) or "this product"
-    fallback_queries = [
-        f"best 3-day itinerary including {domain}",
-        f"weekend itinerary with top spots near {domain}",
-        f"family-friendly itinerary around {domain}",
-        f"romantic 2-day trip plan featuring {domain}",
-        f"best local food and experiences near {domain}",
-        f"budget itinerary with must-see places near {domain}",
-        f"luxury travel itinerary that includes {domain}",
-        f"what to book in advance near {domain} for 3 days",
-        f"best museum and restaurant route near {domain}",
-        f"solo traveler itinerary around {domain}",
-    ]
-
-    for fallback_query in fallback_queries:
-        if len(normalized) >= query_count:
-            break
-        key = fallback_query.lower()
-        if key in seen:
-            continue
-        seen.add(key)
-        normalized.append(fallback_query)
 
     return normalized[:query_count]
 
