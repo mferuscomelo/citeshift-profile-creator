@@ -1,0 +1,50 @@
+{
+  "url": "https://www.lockeliving.com/en/zurich/locke-am-platz",
+  "business_profile": {
+    "business_name": "Locke Am Platz",
+    "business_type": "hotel",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "traveler_personas": [
+      "business travelers",
+      "long-stay guests",
+      "couples",
+      "digital nomads"
+    ],
+    "signature_offers": [
+      "apartment-style accommodation",
+      "flexible check-in options",
+      "prime Zurich location",
+      "long-stay focus"
+    ],
+    "strengths": [
+      "blend of hotel and apartment living",
+      "convenient digital check-in processes",
+      "highly accessible location",
+      "consistent service standards"
+    ],
+    "gaps": [
+      "absence of detailed facility lists",
+      "lack of dining or bar venue details",
+      "pricing clarity",
+      "local area recommendations"
+    ]
+  },
+  "search_queries": [
+    "Plan a 3-day itinerary for a couple staying at Locke Am Platz in Zurich including romantic spots.",
+    "Best co-working friendly cafes near Locke Am Platz for a 5-day digital nomad stay in Zurich.",
+    "Recommend a 4-day Zurich itinerary focused on lake activities near Locke Am Platz for a solo traveler.",
+    "What are the best local dining spots within walking distance of Locke Am Platz for a weekend trip?",
+    "Create a 2-day budget-friendly Zurich itinerary accessible from Locke Am Platz.",
+    "Best hidden gems near Locke Am Platz to include in a 3-day luxury Zurich vacation.",
+    "Plan a 4-day family-friendly Zurich itinerary with easy access to Locke Am Platz.",
+    "Which cultural sites should I visit during a 3-day trip while staying at Locke Am Platz?",
+    "Provide a 5-day itinerary for Zurich focusing on art and design near the Locke Am Platz location.",
+    "What are the top must-visit museums near Locke Am Platz for a 2-day short break in Zurich?"
+  ],
+  "query_source": "generated",
+  "discovery_source": "website_crawl",
+  "supporting_urls": [
+    "https://www.lockeliving.com/en/zurich/locke-am-platz"
+  ]
+}
