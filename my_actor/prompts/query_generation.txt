@@ -18,6 +18,8 @@ Supporting URLs: {supporting_urls}
    - The remaining 50% should cover "best places" discovery, neighborhood-specific asks, and persona-driven requests (solo traveler, couples, budget-aware, premium/luxury).
 3. Vertical-Specific Nuance:
    - If Business Type is Restaurant/F&B: Focus on food-led trip asks (quick lunch stops, cozy dinners, hidden gems, and specific signature dishes mentioned in the profile).
+   - If Business Type is Cafe: Focus on coffee quality, breakfast/brunch stops, work-friendly ambiance, and neighborhood vibe.
+   - If Business Type is Coworking Space: Focus on day-pass logistics, reliable Wi-Fi, meeting rooms, quiet work zones, and location convenience for travelers.
    - If Business Type is Hotel/Accommodation: Focus on stay logistics + neighborhood planning (where to stay, proximity to attractions, transport convenience, local vibe).
 4. Context Grounding: You must seamlessly integrate the provided city/neighborhood, business vibe, and signature offers from the Input Data. If the city or country is known, include it naturally in most queries.
 5. Formatting Constraints:

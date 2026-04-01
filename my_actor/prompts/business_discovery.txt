@@ -17,7 +17,7 @@ Supporting URLs:
 
 Rules:
 - Classify business_type using one of:
-	hotel, restaurant, museum, local_experience, mixed_hospitality, unknown
+	hotel, restaurant, cafe, coworking_space, museum, local_experience, mixed_hospitality, unknown
 - Use unknown only when evidence is insufficient.
 - Extract city and country when possible, otherwise null.
 - traveler_personas should be practical audience segments (for example: families, couples, solo travelers, business travelers).
