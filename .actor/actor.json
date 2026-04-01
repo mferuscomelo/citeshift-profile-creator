@@ -2,9 +2,9 @@
   "$schema": "https://apify.com/schemas/v1/actor.ide.json",
   "actorSpecification": 1,
   "name": "citeshift-profile-creator",
-  "title": "Scrape single page in Python",
-  "description": "Scrape data from single page with provided URL.",
-  "version": "0.0",
+  "title": "CiteShift Profile Creator",
+  "description": "Generate a structured travel business profile and traveler-style search queries from a business website URL.",
+  "version": "0.1",
   "buildTag": "latest",
   "meta": {
     "templateId": "python-start",
