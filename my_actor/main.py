@@ -352,10 +352,10 @@ def generate_search_queries(
             raise RuntimeError("Gemini query generation returned no text.")
 
         generated = GeneratedQueries.model_validate_json(response.text)
-        return _normalize_generated_queries(generated.queries, url, query_count)
+        return _normalize_generated_queries(generated.queries, query_count)
     except Exception as error:
         Actor.log.warning(f"Failed to generate queries with Gemini: {error}")
-        return _normalize_generated_queries([], url, query_count)
+        return _normalize_generated_queries([], query_count)
 
 
 async def main() -> None:
